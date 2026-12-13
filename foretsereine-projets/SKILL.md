@@ -1,91 +1,54 @@
 ---
 name: foretsereine-projets
-description: Suivi des gros projets de ForetSereine (Linux From Scratch, map d'horreur Fortnite, tout projet sur plusieurs sessions) dans son vault AIsidian, méthode façon Craft Anything : brief, plan, hypothèses, constats, inconnues, passation. À utiliser quand il démarre, reprend ou fait avancer un gros projet.
+description: Suivi des gros projets de ForetSereine (Linux From Scratch, map d'horreur Fortnite, tout projet sur plusieurs sessions) dans le vault AIsidian, façon Craft Anything : brief, plan, hypothèses, constats, passation.
 ---
 
-# Suivi des gros projets de ForetSereine
+# Gros projets de ForetSereine
 
-Un gros projet s'étale sur plusieurs conversations. Sa note dans le vault AIsidian est la **mémoire de travail** : on la lit en arrivant, on la tient à jour pendant, on écrit la passation en partant. Même logique que Craft Anything (brief, plan, hypothèses, constats, passation), mais dans Obsidian.
+La note du projet dans AIsidian est la mémoire de travail (logique Craft Anything) : la lire en arrivant, la tenir à jour, écrire la passation en partant.
 
-## Où
-- Une note par projet : `10-Projets/Gros projets/Projet <nom>.md`, listée dans l'index [[Gros projets]] (sections « En cours » / « Terminés »).
-- Outils : connecteur AIsidian (`search`, `read_note`, `update_note`, `append_to_note`, `create_note`). Toujours lire la note juste avant d'écrire et passer sa version dans `expected_version`.
-- Si le connecteur est indisponible : le dire en une ligne, travailler quand même, et donner à la fin le bloc « Passation » à recopier.
+## Où et comment écrire
+`10-Projets/Gros projets/Projet <nom>.md`, listée dans [[Gros projets]] (En cours / Terminés). Lire la note **une seule fois** en début de session ; ensuite `update_note` ciblé (une ligne ou une case, avec la version lue) ou `append_to_note` avec `heading`, sans relire. Connecteur indisponible : le dire en une ligne, travailler quand même, et donner à la fin le bloc Passation à recopier.
 
-## 1. Arriver sur un projet
-1. `search` le nom du projet, puis `read_note`.
-2. Repartir de **Passation** et de **Plan**, pas de zéro. Ne pas refaire ce qui est coché.
-3. Si la note a plus de 7 jours, demander en une question ce qui a bougé depuis (fait hors conversation, changement d'avis).
+## Arriver
+`search` puis `read_note`. Repartir de Passation et du Plan, ne pas refaire ce qui est coché. Note de plus de 7 jours : demander en une question ce qui a bougé.
 
-## 2. Démarrer un nouveau projet
-Avant de créer la note, poser les questions qui manquent (en une seule fois, choix cliquables si possible) :
-- objectif et critère de fin (« c'est fini quand… ») ;
-- contraintes (budget, matériel, ce qu'il ne veut pas) ;
-- machine(s) concernée(s) (PC fixe Windows ou NixOS, ThinkPad Kali, dell-1, dell-2, passerelle) ;
-- niveau de guidage voulu (pas à pas ou grandes étapes).
+## Nouveau projet
+Poser en une fois (choix cliquables) ce qui manque : objectif et critère de fin, contraintes (budget, matériel, ce qu'il ne veut pas), machines, niveau de guidage (pas à pas ou grandes étapes). Puis `create_note` (`folder` `10-Projets/Gros projets`, `type` `project`, tags `gros-projets` + sujet) et une ligne dans [[Gros projets]].
 
-Puis `create_note` avec `folder: "10-Projets/Gros projets"`, `type: "project"`, tags `gros-projets` + sujet, et ajouter la ligne dans [[Gros projets]].
-
-## 3. Modèle de note
-
+## Modèle
 ```markdown
 # Projet <nom>
 > Statut : en cours | en pause | terminé. Machine(s) : … Dernière session : AAAA-MM-JJ
-
 ## Brief
-- Objectif :
-- Pourquoi :
-- Fini quand :
-- Contraintes :
-- Machines :
-
+Objectif, pourquoi, fini quand, contraintes, machines.
 ## Plan
 - [x] 1. … (fait le AAAA-MM-JJ)
-- [ ] 2. … **(en cours)**
-- [ ] 3. … **(bloqué : raison)**
-
+- [ ] 2. … **(en cours)** / **(bloqué : raison)**
 ## Hypothèses
-| # | Hypothèse | Ce qui la confirmerait ou l'infirmerait | État |
-| --- | --- | --- | --- |
-| H1 | … | … | à tester / confirmée / infirmée / abandonnée |
-
+| # | Hypothèse | Ce qui la confirmerait ou l'infirmerait | État (à tester / confirmée / infirmée) |
 ## Constats
-- AAAA-MM-JJ : constat (source : commande et sortie, doc, test). Pas de constat sans source.
-
+- AAAA-MM-JJ : constat (source : commande et sortie, doc, test)
 ## Inconnues
-- [ ] question encore ouverte qui compte pour la suite
-
+- [ ] question ouverte qui compte pour la suite
 ## Décisions
 - AAAA-MM-JJ : décision, raison, options écartées
-
 ## Passation
-- Où on en est :
-- Prochaine étape exacte (machine + commande ou action) :
-- Pièges à éviter :
-
+Où on en est ; prochaine étape exacte (machine + commande) ; pièges à éviter.
 ## Journal des sessions
-- AAAA-MM-JJ : résumé en une ligne → [[note de la conversation]]
-
+- AAAA-MM-JJ : une ligne → [[note de conversation]]
 ## Liens
 ```
+Notes existantes : garder leurs sections, ajouter celles qui manquent, ne rien supprimer.
 
-Les notes déjà existantes peuvent garder leurs propres sections en plus (par exemple « Config de VM proposée ») : ne rien supprimer, ajouter les sections manquantes.
+## Pendant
+- Dire si c'est constaté (avec source), déduit ou supposé (conditionnel, dans Hypothèses ou Inconnues).
+- Prédire le résultat avant une commande de test ; s'il diffère, corriger l'hypothèse au lieu d'expliquer après coup.
+- Commandes : machine et shell (PowerShell admin ou non, bash, chroot LFS…), lignes courtes une par une.
+- Mettre le Plan à jour dès qu'une étape change. Erreur réglée : journal des erreurs (`foretsereine-depannage`).
 
-## 4. Pendant le travail
-- **Constaté, déduit, supposé** : dire lequel. Un constat vient d'une sortie réelle ou d'une doc ; une déduction se calcule à partir des constats ; une supposition s'écrit au conditionnel et va dans Hypothèses ou Inconnues.
-- **Prédire puis vérifier** : avant une commande de test, écrire ce qu'on s'attend à voir. Si le résultat diffère, mettre à jour l'hypothèse au lieu d'expliquer le résultat après coup.
-- Chaque commande donnée précise **la machine et le shell** (PowerShell admin ou non, bash, chroot LFS, etc.), en lignes courtes à coller une par une.
-- Mettre le **Plan** à jour dès qu'une étape change d'état, pas seulement à la fin.
-- Toute erreur réglée en route va aussi dans le journal des erreurs (skill `foretsereine-depannage`).
-
-## 5. En partant (fin de chaque session, sans attendre qu'on le demande)
-1. Plan à jour (fait / en cours / bloqué avec raison).
-2. Passation réécrite comme si un inconnu reprenait demain.
-3. Une ligne dans « Journal des sessions » avec lien vers la note de conversation (skill `foretsereine-memo-aisidian`).
-4. Ligne d'en-tête « Dernière session » mise à jour.
-5. Projet terminé : statut « terminé », déplacer sa ligne vers « Terminés » dans [[Gros projets]].
+## En partant (sans attendre qu'on le demande)
+Plan à jour, Passation réécrite pour un inconnu qui reprendrait demain, une ligne dans Journal des sessions (lien vers la note de conversation, `foretsereine-memo-aisidian`), en-tête « Dernière session ». Projet fini : statut « terminé » et ligne déplacée vers Terminés dans [[Gros projets]].
 
 ## Règles
-- Aucun secret dans la note (mots de passe, clés, jetons, adresses SimpleX).
-- Ne jamais cocher une étape que ForetSereine n'a pas confirmée comme faite.
-- Ne jamais passer une note en `validated` : c'est ForetSereine qui le fait.
+Aucun secret. Ne cocher que ce que ForetSereine confirme comme fait. Jamais de passage en `validated`.
