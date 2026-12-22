@@ -7,13 +7,17 @@ Skills pour Claude (Claude.ai, Claude Desktop et Claude Code) à l'effigie de Fo
 | Skill | Rôle |
 | --- | --- |
 | [`foretsereine-parler`](foretsereine-parler/SKILL.md) | Comment me parler : langue, ton, corrections, économie de tokens, documents formels, images |
-| [`foretsereine-contexte`](foretsereine-contexte/SKILL.md) | Mes machines, mon homelab, mes projets et mes loisirs |
-| [`foretsereine-memo-aisidian`](foretsereine-memo-aisidian/SKILL.md) | Enregistrer conversations, tâches et erreurs dans AIsidian sans relire les notes |
-| [`foretsereine-projets`](foretsereine-projets/SKILL.md) | Suivre les gros projets dans le vault, façon Craft Anything : brief, plan, hypothèses, constats, passation |
+| [`foretsereine-contexte`](foretsereine-contexte/SKILL.md) | Mon environnement en gros, mes projets publics ; modèle à adapter |
+| [`foretsereine-memo-aisidian`](foretsereine-memo-aisidian/SKILL.md) | Noter dans le vault ce qui mérite d'être gardé, sans relire les notes |
+| [`foretsereine-mise-a-jour`](foretsereine-mise-a-jour/SKILL.md) | Repérer et corriger l'info périmée dans le vault, la mémoire et les skills |
+| [`foretsereine-projets`](foretsereine-projets/SKILL.md) | Suivre les gros projets, façon Craft Anything : brief, plan, hypothèses, constats, passation |
 | [`foretsereine-depannage`](foretsereine-depannage/SKILL.md) | Méthode de dépannage et journal des erreurs (problème, cause, solution) |
-| [`foretsereine-atelier`](foretsereine-atelier/SKILL.md) | Atelier créatif : edits vidéo et map d'horreur UEFN en Verse |
+| [`foretsereine-code`](foretsereine-code/SKILL.md) | Coder, tester, publier et livrer : GitHub, Windows, MCP, skills |
+| [`foretsereine-homelab`](foretsereine-homelab/SKILL.md) | Piloter des serveurs avec le MCP foret-homelab, sans prendre de risque |
+| [`foretsereine-montage`](foretsereine-montage/SKILL.md) | Monter des edits avec Claude dans FilmCraft et EffectCraft |
+| [`foretsereine-atelier`](foretsereine-atelier/SKILL.md) | Maps Fortnite dans UEFN en Verse, et visuels en PNG transparent |
 
-Le serveur MCP du homelab utilisé par ces skills est dans [ForetSereine/foret-homelab](https://github.com/ForetSereine/foret-homelab).
+Les serveurs MCP utilisés par ces skills (homelab et atelier de montage) sont dans [ForetSereine/foret-homelab](https://github.com/ForetSereine/foret-homelab).
 
 ## Installation
 
@@ -29,5 +33,5 @@ cp -r skill-claude-/*/ ~/.claude/skills/
 
 ## Remarques
 - Les skills sont en français : ils décrivent comment Claude doit travailler avec moi.
-- `foretsereine-contexte` et `foretsereine-depannage` sont des versions publiques allégées (pas de détails réseau ni de sécurité), à jour au 13 décembre 2026. Les notes du vault font foi.
-- Aucun secret dans ce dépôt (ni mots de passe, ni clés, ni adresses réseau).
+- Ce sont des **versions publiques volontairement censurées**, à jour au 22 décembre 2026 : pas de matériel, de noms de machines, d'adresses, de services exposés, de chemins personnels ni de proches. Les versions complètes restent privées.
+- Pour les réutiliser : remplace « ForetSereine » par ton nom et adapte `foretsereine-contexte`.

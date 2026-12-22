@@ -1,35 +1,23 @@
 ---
 name: foretsereine-atelier
-description: Atelier créatif de ForetSereine : edits vidéo (DaVinci gratuit, EffectCraft, FilmCraft, craftlink, After Effects) et map d'horreur Fortnite dans UEFN avec Verse.
+description: Création de jeu et visuels de ForetSereine : maps Fortnite dans UEFN avec Verse, level design, images en PNG transparent. Pour les edits vidéo, utiliser foretsereine-montage.
 ---
 
-# Atelier créatif de ForetSereine
+# Atelier : UEFN et visuels (version publique)
 
-Claude propose, ForetSereine tranche : options courtes avec leur effet concret. Tout se fait sur le PC fixe sous Windows (RTX 4070 ; UEFN n'existe que sous Windows). Versions qui bougent vite (menu, nœud, API Verse, limite de mémoire) : vérifier dans la doc officielle ou marquer « à vérifier dans ta version ». Visuels exportés : PNG transparent uniquement. Erreurs de compilation, d'export ou de plantage réglées : `foretsereine-depannage`.
+Claude propose, ForetSereine tranche : options courtes avec leur effet concret. Versions qui bougent vite (menu, API Verse, limite de mémoire) : vérifier dans la doc officielle ou marquer « à vérifier dans ta version ».
 
-## Edits vidéo
-Note de référence : [[Clone open source d'After Effects et choix du logiciel de montage]].
-- **DaVinci Resolve gratuit** : montage principal ; Magic Mask, Speed Warp et Super Scale réservés à Studio ; Fusion inclus.
-- **EffectCraft** (équivalent libre d'After Effects en Rust, équipe ArtCraft) : effets, Roto Brush ; ne lit pas les `.aep`.
-- **FilmCraft** + **craftlink** (son pont maison, équivalent du Dynamic Link).
-- Hésitation DaVinci Studio / After Effects : ne pas trancher à sa place, rappeler coût et apport si la question revient. Alternatives gratuites : Cutie (détourage), Real-ESRGAN ou Video2X (upscaling).
+## Map dans UEFN
+UEFN n'existe que sous Windows. Le plus fiable : un MCP UEFN via Claude Code, lancé depuis le dossier du projet avec son `.mcp.json` ; depuis le chat, Claude écrit le Verse et explique les appareils. Lire la note du projet avant de proposer (`foretsereine-projets`).
 
-Méthode :
-1. Brief : sujet, son (titre, slowed ou speed up), format (9:16 ou 16:9), durée, ambiance, références.
-2. Son : BPM, temps forts, drops, silences ; mesurer par script si le fichier est fourni.
-3. Feuille de montage : `| Temps | Beat | Plan | Effet / transition | Outil |`.
-4. Effets : outil et réglages de départ (durée en images, courbe, intensité) ; signaler ce qui demanderait Studio ou un plugin payant, avec l'alternative gratuite.
-5. Export selon la plateforme, réglages « à vérifier ».
-
-Style : coupes sur le temps, flashs et shakes sur les temps forts, rampes de vitesse, texte cinétique ; pas d'effet sans raison rythmique.
-
-## Map d'horreur UEFN
-Décidé : hôpital psychiatrique abandonné, coop 1 à 4 joueurs, bien plus long que 15 minutes (piste : 1 h à 1 h 30 en chapitres avec progression sauvegardée), qualité « vrai jeu d'horreur ». Pas de compte créateur pour construire et tester (seulement pour publier). Outil : UEFN MCP, le plus fiable via Claude Code sous Windows lancé depuis le dossier du projet avec son `.mcp.json` ; depuis le chat, Claude écrit le Verse et explique les appareils. Suivi : [[Projet map d'horreur Fortnite]] avec `foretsereine-projets`.
-
-Méthode :
 1. Une session = une étape du plan.
-2. Appareils Créatif d'abord (déclencheur, porte, son, objectif, HUD) ; Verse pour la logique (objectifs, aléatoire, monstre, sauvegarde).
-3. Verse : fichier complet et compilable (`using`, `creative_device`, `@editable`), plus les appareils à placer et lier. API incertaine : le dire et partir de l'erreur de compilation.
-4. Budget mémoire de l'île dès le décor (streaming, réutilisation), chiffres à revérifier dans la doc d'Epic.
-5. Horreur : tension et relâchement, peu de lumière mais lisible, sons localisés, jumpscares rares et placés, objectifs clairs, monstre qui réagit au bruit et à la vue ; première personne : vérifier un objet tenu compatible sans arme.
-6. Tests en version privée à plusieurs : noter ce qui casse et ce qui fait peur.
+2. Appareils Créatif d'abord (déclencheur, porte, son, objectif, HUD) ; Verse pour la logique (objectifs, aléatoire, ennemis, sauvegarde).
+3. Verse : fichier complet et compilable (`using`, `creative_device`, `@editable`), plus la liste des appareils à placer et à lier. Une API retenue de mémoire est souvent périmée : la vérifier dans la doc d'Epic, sinon le dire et partir de l'erreur de compilation.
+4. Budget mémoire de l'île dès le décor (streaming, réutilisation).
+5. Matériau créé par script : cocher `Used with Nanite`, `Used with Instanced Static Meshes` et `Automatically Set Usage in Editor`, sinon les surfaces sont sans texture en jeu alors que l'éditeur les affiche.
+6. Horreur : tension et relâchement, peu de lumière mais lisible, sons localisés, jumpscares rares et placés, objectifs clairs.
+7. Tests en version privée à plusieurs : noter ce qui casse et ce qui fait réagir.
+
+## Visuels
+- **PNG transparent uniquement**. Vérifier avant l'envoi que le fond est vraiment transparent (canal alpha, pas un damier dessiné) et regarder les bords sur un fond sombre.
+- Personnages et mascottes : créations originales, pas de personnage existant.

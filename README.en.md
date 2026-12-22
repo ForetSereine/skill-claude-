@@ -7,13 +7,17 @@ Skills for Claude (Claude.ai, Claude Desktop and Claude Code) tailored to ForetS
 | Skill | Purpose |
 | --- | --- |
 | [`foretsereine-parler`](foretsereine-parler/SKILL.md) | How to talk to me: language, tone, corrections, token economy, formal documents, images |
-| [`foretsereine-contexte`](foretsereine-contexte/SKILL.md) | My machines, homelab, projects and hobbies |
-| [`foretsereine-memo-aisidian`](foretsereine-memo-aisidian/SKILL.md) | Save conversations, tasks and fixed errors to AIsidian without re-reading notes |
-| [`foretsereine-projets`](foretsereine-projets/SKILL.md) | Track long projects in the vault, Craft Anything style: brief, plan, hypotheses, findings, handoff |
+| [`foretsereine-contexte`](foretsereine-contexte/SKILL.md) | My setup in broad strokes and my public projects; a template to adapt |
+| [`foretsereine-memo-aisidian`](foretsereine-memo-aisidian/SKILL.md) | Save what is worth keeping to the vault, without re-reading notes |
+| [`foretsereine-mise-a-jour`](foretsereine-mise-a-jour/SKILL.md) | Find and fix outdated information in the vault, memory and skills |
+| [`foretsereine-projets`](foretsereine-projets/SKILL.md) | Track long projects, Craft Anything style: brief, plan, hypotheses, findings, handoff |
 | [`foretsereine-depannage`](foretsereine-depannage/SKILL.md) | Troubleshooting method and error log (problem, cause, fix) |
-| [`foretsereine-atelier`](foretsereine-atelier/SKILL.md) | Creative workshop: video edits and a UEFN horror map in Verse |
+| [`foretsereine-code`](foretsereine-code/SKILL.md) | Write, test, publish and deliver code: GitHub, Windows, MCP servers, skills |
+| [`foretsereine-homelab`](foretsereine-homelab/SKILL.md) | Run servers with the foret-homelab MCP server, without taking risks |
+| [`foretsereine-montage`](foretsereine-montage/SKILL.md) | Edit videos with Claude in FilmCraft and EffectCraft |
+| [`foretsereine-atelier`](foretsereine-atelier/SKILL.md) | Fortnite maps in UEFN with Verse, and transparent PNG artwork |
 
-The homelab MCP server these skills rely on lives in [ForetSereine/foret-homelab](https://github.com/ForetSereine/foret-homelab).
+The MCP servers these skills rely on (homelab and editing studio) live in [ForetSereine/foret-homelab](https://github.com/ForetSereine/foret-homelab).
 
 ## Installation
 
@@ -29,5 +33,5 @@ cp -r skill-claude-/*/ ~/.claude/skills/
 
 ## Notes
 - The skills themselves are written in French: they tell Claude how to work with me.
-- `foretsereine-contexte` and `foretsereine-depannage` are trimmed public versions (no network or security details), up to date as of 13 December 2026. The vault notes are the source of truth.
-- No secrets in this repository (no passwords, keys or network addresses).
+- These are **deliberately censored public versions**, up to date as of 22 December 2026: no hardware, machine names, addresses, exposed services, personal paths or relatives. The full versions stay private.
+- To reuse them: replace "ForetSereine" with your own name and adapt `foretsereine-contexte`.
