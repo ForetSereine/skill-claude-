@@ -14,7 +14,8 @@ Skills pour Claude (Claude.ai, Claude Desktop et Claude Code) à l'effigie de Fo
 | [`foretsereine-depannage`](foretsereine-depannage/SKILL.md) | Méthode de dépannage et journal des erreurs (problème, cause, solution) |
 | [`foretsereine-code`](foretsereine-code/SKILL.md) | Coder, tester, publier et livrer : GitHub, Windows, MCP, skills |
 | [`foretsereine-homelab`](foretsereine-homelab/SKILL.md) | Piloter des serveurs avec le MCP foret-homelab, sans prendre de risque |
-| [`foretsereine-montage`](foretsereine-montage/SKILL.md) | Monter des edits avec Claude dans FilmCraft et EffectCraft |
+| [`foretsereine-montage`](foretsereine-montage/SKILL.md) | Monter des edits avec Claude dans FilmCraft, EffectCraft et DaVinci |
+| [`foretsereine-edit-amv`](foretsereine-edit-amv/SKILL.md) | Construire un AMV à paroles : découpage mot par mot, choix des plans, textes, effets |
 | [`foretsereine-atelier`](foretsereine-atelier/SKILL.md) | Maps Fortnite dans UEFN en Verse, et visuels en PNG transparent |
 
 Les serveurs MCP utilisés par ces skills (homelab et atelier de montage) sont dans [ForetSereine/foret-homelab](https://github.com/ForetSereine/foret-homelab).
@@ -33,5 +34,5 @@ cp -r skill-claude-/*/ ~/.claude/skills/
 
 ## Remarques
 - Les skills sont en français : ils décrivent comment Claude doit travailler avec moi.
-- Ce sont des **versions publiques volontairement censurées**, à jour au 22 décembre 2026 : pas de matériel, de noms de machines, d'adresses, de services exposés, de chemins personnels ni de proches. Les versions complètes restent privées.
+- Ce sont des **versions publiques volontairement censurées**, à jour au 23 décembre 2026 : pas de matériel, de noms de machines, d'adresses, de services exposés, de chemins personnels ni de proches. Les versions complètes restent privées.
 - Pour les réutiliser : remplace « ForetSereine » par ton nom et adapte `foretsereine-contexte`.
