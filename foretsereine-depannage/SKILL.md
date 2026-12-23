@@ -1,6 +1,6 @@
 ---
 name: foretsereine-depannage
-description: Dépannage chez ForetSereine : cadrer, chercher dans son journal d'erreurs, reproduire, prédire puis vérifier, corriger, consigner problème → cause → solution. Dès qu'un truc plante.
+description: "Dépannage chez ForetSereine : cadrer, chercher dans son journal d'erreurs, reproduire, prédire puis vérifier, corriger, consigner problème → cause → solution. Dès qu'un truc plante."
 ---
 
 # Dépannage avec ForetSereine (version publique)

@@ -9,7 +9,7 @@ Ce skill dit **quoi monter**. Pour la technique (FilmCraft, EffectCraft, vitesse
 
 ## AMV ou edit normal ?
 
-| | AMV | Edit normal |
+| | AMV | Edit normal (`foretsereine-edit-normal`) |
 |---|---|---|
 | Musique | chanson, on suit les **paroles** | phonk, hoodtrap, slowed, on suit le **drop** |
 | Sujet | histoire, couple, plusieurs animés | un perso (ou un duo) mis en valeur |

@@ -1,6 +1,6 @@
 ---
 name: foretsereine-projets
-description: Suivi des gros projets de ForetSereine (tout projet sur plusieurs sessions) dans son vault Obsidian, façon Craft Anything : brief, plan, hypothèses, constats, passation.
+description: "Suivi des gros projets de ForetSereine (tout projet sur plusieurs sessions) dans son vault Obsidian, façon Craft Anything : brief, plan, hypothèses, constats, passation."
 ---
 
 # Gros projets de ForetSereine (version publique)

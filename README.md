@@ -16,6 +16,7 @@ Skills pour Claude (Claude.ai, Claude Desktop et Claude Code) à l'effigie de Fo
 | [`foretsereine-homelab`](foretsereine-homelab/SKILL.md) | Piloter des serveurs avec le MCP foret-homelab, sans prendre de risque |
 | [`foretsereine-montage`](foretsereine-montage/SKILL.md) | Monter des edits avec Claude dans FilmCraft, EffectCraft et DaVinci |
 | [`foretsereine-edit-amv`](foretsereine-edit-amv/SKILL.md) | Construire un AMV à paroles : découpage mot par mot, choix des plans, textes, effets |
+| [`foretsereine-edit-normal`](foretsereine-edit-normal/SKILL.md) | Construire un edit de perso sur un drop : intro, boucle de 8 plans, mouvement, effets |
 | [`foretsereine-atelier`](foretsereine-atelier/SKILL.md) | Maps Fortnite dans UEFN en Verse, et visuels en PNG transparent |
 
 Les serveurs MCP utilisés par ces skills (homelab et atelier de montage) sont dans [ForetSereine/foret-homelab](https://github.com/ForetSereine/foret-homelab).

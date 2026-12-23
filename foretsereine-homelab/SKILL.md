@@ -1,6 +1,6 @@
 ---
 name: foretsereine-homelab
-description: Piloter un petit homelab avec le MCP foret-homelab : état, réveil, conteneurs, sauvegardes, partages, commandes validées à l'écran. Dès qu'il est question des serveurs, du NAS ou de Docker.
+description: "Piloter un petit homelab avec le MCP foret-homelab : état, réveil, conteneurs, sauvegardes, partages, commandes validées à l'écran. Dès qu'il est question des serveurs, du NAS ou de Docker."
 ---
 
 # Homelab avec foret-homelab (version publique)

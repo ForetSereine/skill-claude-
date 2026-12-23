@@ -1,6 +1,6 @@
 ---
 name: foretsereine-atelier
-description: Création de jeu et visuels de ForetSereine : maps Fortnite dans UEFN avec Verse, level design, images en PNG transparent. Pour les edits vidéo, utiliser foretsereine-montage.
+description: "Création de jeu et visuels de ForetSereine : maps Fortnite dans UEFN avec Verse, level design, images en PNG transparent. Pour les edits vidéo, utiliser foretsereine-montage."
 ---
 
 # Atelier : UEFN et visuels (version publique)

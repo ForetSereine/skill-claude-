@@ -1,6 +1,6 @@
 ---
 name: foretsereine-code
-description: Projets de code de ForetSereine : dépôt GitHub, programme, script Windows, MCP ou skill à créer, corriger, tester, publier, installer. Dès qu'il demande de coder, pousser ou faire un .exe.
+description: "Projets de code de ForetSereine : dépôt GitHub, programme, script Windows, MCP ou skill à créer, corriger, tester, publier, installer. Dès qu'il demande de coder, pousser ou faire un .exe."
 ---
 
 # Coder avec ForetSereine (version publique)

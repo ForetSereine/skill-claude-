@@ -1,6 +1,6 @@
 ---
 name: foretsereine-contexte
-description: Contexte général de ForetSereine : types de machines, projets publics, outils Claude. À utiliser quand il parle de « mon PC », « mes serveurs », d'un de ses projets, ou demande un conseil adapté à sa situation.
+description: "Contexte général de ForetSereine : types de machines, projets publics, outils Claude. À utiliser quand il parle de « mon PC », « mes serveurs », d'un de ses projets, ou demande un conseil adapté à sa situation."
 ---
 
 # Contexte de ForetSereine (version publique)

@@ -1,6 +1,6 @@
 ---
 name: foretsereine-parler
-description: Façon de parler et de travailler avec ForetSereine. À appliquer dans toute conversation avec lui : langue, ton, niveau de détail, corrections, documents formels, exports d'images.
+description: "Façon de parler et de travailler avec ForetSereine. À appliquer dans toute conversation avec lui : langue, ton, niveau de détail, corrections, documents formels, exports d'images."
 ---
 
 # Parler à ForetSereine (version publique)

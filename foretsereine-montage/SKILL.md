@@ -18,7 +18,7 @@ Passages d'un logiciel à l'autre : [craftlink](https://github.com/ForetSereine/
 
 Le monteur garde la main : ce qu'il place, corrige ou cale lui-même, ne pas repasser dessus. Relire l'état de la séquence avant chaque série de modifications.
 
-Pour un AMV à paroles, charger aussi `foretsereine-edit-amv`.
+Quoi monter : `foretsereine-edit-amv` pour un AMV à paroles, `foretsereine-edit-normal` pour un edit de perso, une trend ou un drop.
 
 ## 1. Vérifier avant de toucher
 - `etat_atelier` s'il est là ; sinon `project_inspect` (FilmCraft) et `get_project` (EffectCraft).

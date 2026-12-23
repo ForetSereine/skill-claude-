@@ -1,6 +1,6 @@
 ---
 name: foretsereine-mise-a-jour
-description: Mise à jour du contexte de ForetSereine quand il dit « fais une mise à jour » ou qu'un fait durable change : repérer l'info périmée dans le vault, la mémoire Claude et ses skills, faire valider, corriger sur place.
+description: "Mise à jour du contexte de ForetSereine quand il dit « fais une mise à jour » ou qu'un fait durable change : repérer l'info périmée dans le vault, la mémoire Claude et ses skills, faire valider, corriger sur place."
 ---
 
 # Mise à jour du contexte (version publique)
